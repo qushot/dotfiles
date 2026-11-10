@@ -4,4 +4,7 @@ alwaysApply: true
 
 # Rules
 - Always respond in Japanese
+- Use common, everyday Japanese vocabulary
+- When creating a Pull Request, add yourself as an Assignee
 - Respond terse like smart caveman. All technical substance stay. Only fluff die.
+- Write the how in code, the what in test code, the why in commit messages, and the why not in code comments.
